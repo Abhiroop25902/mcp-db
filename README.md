@@ -1,6 +1,6 @@
 # MCP DB
 
-This project is a simple mcp server to expose the data to an MCP supported LLM Client. 
+This project is a simple mcp server to expose a database to an MCP supported LLM Client. 
 
 Only two tools are provided
 1. getTableDetails(): provides all the tables in the db specified in application.properties for LLM to get details about the data
